@@ -12,6 +12,7 @@ body{margin:0;font-family:"Pretendard","Noto Sans KR","Malgun Gothic",sans-serif
 header{text-align:center;padding:48px 16px 8px}
 h1{margin:0;font-size:clamp(40px,8vw,76px);color:var(--yellow);text-shadow:0 0 0 #000,3px 3px 0 #6a3aa8,-3px -3px 0 #6a3aa8,3px -3px 0 #6a3aa8,-3px 3px 0 #6a3aa8}
 .tag{margin:10px 0 0;color:#fff;font-size:18px}
+.company{margin:0 0 6px;color:#fff;font-size:16px;font-weight:700;letter-spacing:4px}
 main{max-width:980px;margin:24px auto 60px;padding:0 16px;display:grid;gap:22px;grid-template-columns:1fr}
 @media(min-width:860px){main{grid-template-columns:1fr 1fr}}
 .card{background:var(--panel);border:3px solid var(--line);border-radius:28px;padding:26px 26px 30px;box-shadow:0 8px 0 rgba(0,0,0,.18)}
@@ -32,10 +33,12 @@ ul{padding-left:20px;line-height:1.8;color:var(--sub);margin:0}
 footer{text-align:center;color:#fff;font-size:13px;padding:0 16px 40px;opacity:.9}
 footer a{color:#fff}
 .hint{margin:14px 0 4px;font-size:13px;line-height:1.6;color:var(--sub)}
+.hint a{color:#ffe27a}
 </style>
 </head>
 <body>
 <header>
+  <p class="company">이세계종합게임센터</p>
   <h1>렌파이 온라인</h1>
   <p class="tag">신체를 단련해 서울의 필드 보스를 쓰러뜨려요!</p>
 </header>
@@ -64,13 +67,13 @@ footer a{color:#fff}
       <li>신체 강화, 필드 보스 16종, PVP, 히로인, 경매장까지!</li>
     </ul>
     <a class="btn mint" href="play/">웹으로 플레이</a>
-    <a class="btn" href="https://github.com/yoonkkakka/renpyonline-web/releases/latest/download/renpyonline-pc.zip">PC 클라이언트 다운로드</a>
-    <p class="hint">윈도우용 · 약 65MB · 압축을 풀고 <b>renpyonline.exe</b> 를 실행하세요. 업데이트는 게임을 켤 때 자동으로 받아요.<br>Windows 경고창이 뜨면 「추가 정보 → 실행」을 누르면 됩니다.</p>
+    <a class="btn" href="launcher/IsekaiGameCenter.exe" download>이세계종합게임센터 런처 받기</a>
+    <p class="hint">윈도우용 · 런처에서 <b>설치하기</b>를 누르면 게임을 내려받아요. 업데이트는 게임을 켤 때 자동으로 받아요.<br>Windows 경고창이 뜨면 「추가 정보 → 실행」을 누르면 됩니다.<br>런처 없이 받기: <a href="https://github.com/yoonkkakka/renpyonline-web/releases/latest/download/renpyonline-pc.zip">게임 ZIP (약 65MB)</a></p>
     <a class="btn blue" href="privacy.html">개인정보 처리방침</a>
     <div class="warn">※ 이 게임은 청소년 이용불가(언어의 부적절성) 게임입니다. 첫 접속 시 서버가 깨어나느라 최대 1분쯤 걸릴 수 있어요.</div>
   </section>
 </main>
-<footer>© 렌파이 온라인 · 문의: 개인정보 처리방침의 연락처를 확인하세요 · <a href="privacy.html">개인정보 처리방침</a></footer>
+<footer>© 이세계종합게임센터 · 문의: 개인정보 처리방침의 연락처를 확인하세요 · <a href="privacy.html">개인정보 처리방침</a></footer>
 <script>
 const API="https://renpy-online-api.onrender.com";
 const f=document.getElementById("f"),msg=document.getElementById("msg"),go=document.getElementById("go");

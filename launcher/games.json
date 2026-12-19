@@ -1,0 +1,17 @@
+{
+  "launcher": { "version": "1.0.0", "url": "https://renpyonline.koreaachive.workers.dev/" },
+  "games": [
+    {
+      "id": "renpyonline",
+      "name": "렌파이 온라인",
+      "description": "신체를 단련해 서울의 보스를 쓰러뜨리는 온라인 RPG. PvP, 레이드, 무한의 탑, 경매장까지! 계정은 홈페이지에서 만들어요.",
+      "rating": "청소년 이용불가 (19)",
+      "adult": true,
+      "download": "https://github.com/yoonkkakka/renpyonline-web/releases/latest/download/renpyonline-pc.zip",
+      "exe": "renpyonline.exe",
+      "versionUrl": "https://yoonkkakka.github.io/renpyonline-web/update/updates.json",
+      "package": "pc",
+      "website": "https://renpyonline.koreaachive.workers.dev/"
+    }
+  ]
+}
