@@ -1,9 +1,9 @@
 {
   "pc": {
-    "version": "523695891cf06fcad232a9a22e5f241e01d1a308d5d43b13f0c4e74f3b9cb93c",
+    "version": "424bce321d9462ae59d4970b8134fa7e8d84a3c7a34de835dd54d83989360cab",
     "pretty_version": "1.0",
     "renpy_version": "8.5.3.26051504",
     "rpu_url": "rpu/pc.files.rpu",
-    "rpu_digest": "e22012b1592dbc0ccd5c3c2ad0773240a2273df5916dcdf67c3f120b42472da8"
+    "rpu_digest": "a16844babc701571ecf9f333b0f5707ca761ce6a01d2919b0972324d77377563"
   }
 }
